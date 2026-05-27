@@ -1,0 +1,4 @@
+2026-05-23T06:10:20+00:00 INFO Starting batch import. Cursor: 2026-05-22 17:43:31 (ID: 40), batch size: 100
+2026-05-23T06:10:21+00:00 INFO Batch import completed. Processed: 5 orders in 0.41 seconds. Cursor: 2026-05-22 20:25:01 (ID: 45)
+2026-05-23T18:13:03+00:00 INFO Starting batch import. Cursor: 2026-05-22 20:25:01 (ID: 45), batch size: 100
+2026-05-23T18:13:03+00:00 INFO Batch import completed. Processed: 1 orders in 0.05 seconds. Cursor: 2026-05-23 17:59:23 (ID: 45)

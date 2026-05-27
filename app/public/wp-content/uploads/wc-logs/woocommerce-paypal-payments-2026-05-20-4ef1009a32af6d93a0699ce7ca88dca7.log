@@ -1,0 +1,90 @@
+2026-05-20T14:50:59+00:00 DEBUG #7521 - [New Request] GET /wp-admin/admin.php
+2026-05-20T14:50:59+00:00 DEBUG #7521 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-05-20T14:50:59+00:00 WARNING #7521 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-05-20T14:51:02+00:00 DEBUG #9773 - [New Request] GET /wp-json/wc/v3/wc_paypal/webhooks
+2026-05-20T14:51:02+00:00 DEBUG #9773 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-05-20T14:51:29+00:00 DEBUG #7403 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-05-20T14:51:29+00:00 INFO #7403 - Generating onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-05-20T14:51:30+00:00 DEBUG #7403 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/leileisocks.local\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1hZHZhbmNlZF92YXVsdGluZy1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiJkMTlkNDdkOGEyMjgwNzYzZGZmYTllNDY3MTgwODlmZiJ9","return_url_description":"Return to your shop.","show_add_credit_card":false},"products":["PPCP","ADVANCED_VAULTING"],"capabilities":["PAYPAL_WALLET_VAULTING_ADVANCED"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: f55c99b15c7dd
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+2026-05-20T14:51:32+00:00 DEBUG #5695 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-05-20T14:51:32+00:00 DEBUG #5695 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2026-05-20T14:51:32+00:00 DEBUG #4436 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-05-20T14:51:32+00:00 INFO #5695 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-05-20T14:51:32+00:00 DEBUG #4436 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2026-05-20T14:51:32+00:00 INFO #4436 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-05-20T14:54:26+00:00 DEBUG #6822 - [New Request] POST /wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-05-20T14:54:26+00:00 INFO #6822 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAAhHiIY4f_ehaPHUU1VK4LyqGYxQloN7K9tnU2npxOBcwwegX8tT-TaemoqVMpe7uXD026KnUUc0MxUmI","auth_code":"C21AAP78R7Pj9eohXfccD980Caq6Ezf2f9leKxsb7Ca2XWCNpBwrBok0J15XhGjtBvBbGGm7JOd63xDcPG42udZpeF0ozqCIA","use_sandbox":false}
+2026-05-20T14:54:31+00:00 DEBUG #8147 - [New Request] GET /wp-admin/admin.php
+2026-05-20T14:54:32+00:00 DEBUG #8147 - Validating onboarding ppcpToken: ey...lmZiJ9
+2026-05-20T14:54:32+00:00 INFO #8147 - Validated onboarding ppcpToken: ey...lmZiJ9
+2026-05-20T14:54:32+00:00 INFO #8147 - Extracting connection data from request...
+2026-05-20T14:54:32+00:00 INFO #8147 - Found OAuth merchant data in request CONTEXT: {"merchant_id":"QA69KXJZJ6CZY","merchant_email":"leiyan29@outlook.com","seller_type":"business"}
+2026-05-20T14:54:32+00:00 INFO #8147 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":false,"shared_id":"BAAhHiIY4f_ehaPHUU1VK4LyqGYxQloN7K9tnU2npxOBcwwegX8tT-TaemoqVMpe7uXD026KnUUc0MxUmI"}
+2026-05-20T14:54:32+00:00 DEBUG #8147 - POST https://api-m.paypal.com/v1/oauth2/token/
+Response Debug ID: 92b4fc8ae7144
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+2026-05-20T14:54:32+00:00 DEBUG #8147 - GET https://api-m.paypal.com/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/credentials/
+Response Debug ID: 1ab13a1846277
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+2026-05-20T14:54:32+00:00 INFO #8147 - Updating connection details CONTEXT: {"is_sandbox":false,"client_id":"BAAhHiIY4f_ehaPHUU1VK4LyqGYxQloN7K9tnU2npxOBcwwegX8tT-TaemoqVMpe7uXD026KnUUc0MxUmI","client_secret":"EMXVLuf1FCdCWp8h4iVtMb2sI7xGKKBcXGWHmlGb1Daj2q2B7aksJakUE2WT-R5FnaaLUbNkEPEsOvQ0","merchant_id":"QA69KXJZJ6CZY","merchant_email":"leiyan29@outlook.com","merchant_country":"","seller_type":"business"}
+2026-05-20T14:54:32+00:00 INFO #8147 - Merchant successfully connected to PayPal
+2026-05-20T14:54:32+00:00 INFO #8147 - Calling internal REST endpoint [http://leileisocks.local/wp-json/wc/v3/wc_paypal/common/seller-account]
+2026-05-20T14:54:33+00:00 DEBUG #8147 - Finished internal REST call [http://leileisocks.local/wp-json/wc/v3/wc_paypal/common/seller-account]
+2026-05-20T14:54:33+00:00 INFO #8147 - Internal REST success! CONTEXT: {"json":{"success":true,"data":{"country":"CA"}}}
+2026-05-20T14:54:33+00:00 INFO #8147 - Flushing API caches...
+2026-05-20T14:54:33+00:00 INFO #8147 - Merchant connected, complete onboarding and set defaults.
+2026-05-20T14:54:33+00:00 DEBUG #8147 - Webhook lock acquired for 'register'.
+2026-05-20T14:54:33+00:00 DEBUG #8147 - Webhook operation 'register' started.
+2026-05-20T14:54:34+00:00 DEBUG #8147 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-05-20T14:54:34+00:00 ERROR #8147 - Failed to delete webhooks: [Error] Not Found
+2026-05-20T14:54:34+00:00 INFO #8147 - Webhooks deleted.
+2026-05-20T14:54:34+00:00 DEBUG #8147 - POST https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request Body: {"url":"https:\/\/leileisocks.local\/wp-json\/paypal\/v1\/incoming","event_types":[{"name":"CHECKOUT.ORDER.APPROVED"},{"name":"CHECKOUT.ORDER.COMPLETED"},{"name":"CHECKOUT.PAYMENT-APPROVAL.REVERSED"},{"name":"PAYMENT.CAPTURE.REFUNDED"},{"name":"PAYMENT.AUTHORIZATION.VOIDED"},{"name":"PAYMENT.CAPTURE.REVERSED"},{"name":"PAYMENT.ORDER.CANCELLED"},{"name":"PAYMENT.CAPTURE.DENIED"},{"name":"PAYMENT.CAPTURE.COMPLETED"},{"name":"VAULT.PAYMENT-TOKEN.DELETED"},{"name":"PAYMENT.CAPTURE.PENDING"},{"name":"PAYMENT.SALE.COMPLETED"},{"name":"PAYMENT.SALE.REFUNDED"},{"name":"BILLING.SUBSCRIPTION.CANCELLED"},{"name":"BILLING.PLAN.PRICING-CHANGE.ACTIVATED"},{"name":"CATALOG.PRODUCT.UPDATED"},{"name":"BILLING.PLAN.UPDATED"}]}
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-05-20T14:54:34+00:00 ERROR #8147 - Failed to subscribe webhooks: [Error] Not Found
+2026-05-20T14:54:34+00:00 DEBUG #8147 - Webhook lock released for 'register'.

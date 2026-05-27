@@ -1,0 +1,25 @@
+# Environment & credentials
+wp-config.php
+.DS_Store
+
+# Server configs & logs
+/conf/
+/logs/
+
+# Old theme zip archives (keep only v11.1)
+/app/public/wp-content/themes/leileisocks-v1.0-*.zip
+/app/public/wp-content/themes/leileisocks-v2.0-*.zip
+/app/public/wp-content/themes/leileisocks-v3.0-*.zip
+/app/public/wp-content/themes/leileisocks-v4.0-*.zip
+/app/public/wp-content/themes/leileisocks-v5.0-*.zip
+/app/public/wp-content/themes/leileisocks-v6.0-*.zip
+/app/public/wp-content/themes/leileisocks-v7.0-*.zip
+/app/public/wp-content/themes/leileisocks-v8.0-*.zip
+/app/public/wp-content/themes/leileisocks-v9.0-*.zip
+/app/public/wp-content/themes/leileisocks-v10.0-*.zip
+/app/public/wp-content/themes/leileisocks-v10.1-*.zip
+/app/public/wp-content/themes/leileisocks-v10.2-*.zip
+/app/public/wp-content/themes/leileisocks-v11.0-*.zip
+
+# Excluded video files
+sock_design_customize_banner_V1.mp4
